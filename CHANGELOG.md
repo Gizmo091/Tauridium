@@ -14,6 +14,8 @@ and the project adheres to [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [0.1.14] - 2026-12-14
+
 ### Changed
 - **macOS app icon follows the system style.** On macOS 26 and later the icon
   gets the Liquid Glass treatment and the Default, Dark, Clear and Tinted looks.
